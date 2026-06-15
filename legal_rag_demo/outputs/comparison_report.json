@@ -1,0 +1,177 @@
+[
+  {
+    "query_id": "Q1",
+    "query_type": "single-fact",
+    "query": "What did the Federal Court decide about trade mark infringement for wine products?",
+    "std_latency_ms": 2085.1,
+    "std_top3": [
+      [
+        "Fortron Automotive Treatments Pty Ltd v Jones [2006] FCA 123",
+        0.76
+      ],
+      [
+        "Midamarine Pty Ltd v DMC International Pty Ltd [2006] FCA 14",
+        0.6
+      ],
+      [
+        "Vans, Inc. v Offprice.Com.Au Pty Ltd [2006] FCA 137 (22 Febr",
+        0.5599999999999999
+      ]
+    ],
+    "std_quality_score": 0.64,
+    "graph_latency_ms": 4454.0,
+    "graph_quality_score": 2,
+    "graph_answer_preview": "([QuerySolution(question='What did the Federal Court decide about trade mark infringement for wine products?', docs=['Case: Chief Executive Officer of Customs v Biocontrol Ltd [2006] FCA 107 (16 Febru",
+    "graph_engine": "HippoRAG (Cloud)"
+  },
+  {
+    "query_id": "Q2",
+    "query_type": "citation-single",
+    "query": "How did later cases apply the principle from Minister for Immigration and Ethnic Affairs v Teoh?",
+    "std_latency_ms": 302.2,
+    "std_top3": [
+      [
+        "SZCDA v Minister for Immigration and Multicultural and Indig",
+        0.9466666666666667
+      ],
+      [
+        "SZCDA v Minister for Immigration and Multicultural and Indig",
+        0.92
+      ],
+      [
+        "SZCNP v Minister for Immigration and Multicultural Affairs [",
+        0.7066666666666668
+      ]
+    ],
+    "std_quality_score": 0.858,
+    "graph_latency_ms": 8681.4,
+    "graph_quality_score": 0,
+    "graph_answer_preview": "([QuerySolution(question='How did later cases apply the principle from Minister for Immigration and Ethnic Affairs v Teoh?', docs=[\"Case: SZHIS v Minister for Immigration and Multicultural Affairs [20",
+    "graph_engine": "HippoRAG (Cloud)"
+  },
+  {
+    "query_id": "Q3",
+    "query_type": "multi-hop",
+    "query": "Find cases where the court considered both copyright infringement AND whether an injunction should be granted.",
+    "std_latency_ms": 162.9,
+    "std_top3": [
+      [
+        "Austal Ships Pty Ltd (ACN 079 160 679) v Thurlow [2006] FCA ",
+        0.7200000000000001
+      ],
+      [
+        "Leafbusters Pty Ltd v Four Seasons Gutter Protection Pty Ltd",
+        0.6000000000000001
+      ],
+      [
+        "Midamarine Pty Ltd v DMC International Pty Ltd [2006] FCA 14",
+        0.6
+      ]
+    ],
+    "std_quality_score": 0.64,
+    "graph_latency_ms": 6847.7,
+    "graph_quality_score": 0,
+    "graph_answer_preview": "([QuerySolution(question='Find cases where the court considered both copyright infringement AND whether an injunction should be granted.', docs=[\"Case: Hume Computers Pty Ltd ACN 003 154 827 v Exact I",
+    "graph_engine": "HippoRAG (Cloud)"
+  },
+  {
+    "query_id": "Q4",
+    "query_type": "statute-reference",
+    "query": "Which migration cases discuss procedural fairness in visa cancellation decisions under the Migration Act?",
+    "std_latency_ms": 192.3,
+    "std_top3": [
+      [
+        "Cheng v Minister for Immigration and Multicultural and Indig",
+        0.8933333333333333
+      ],
+      [
+        "Cheng v Minister for Immigration and Multicultural and Indig",
+        0.88
+      ],
+      [
+        "Sayem v Minister for Immigration and Multicultural Affairs [",
+        0.6
+      ]
+    ],
+    "std_quality_score": 0.791,
+    "graph_latency_ms": 15045.8,
+    "graph_quality_score": 1,
+    "graph_answer_preview": "([QuerySolution(question='Which migration cases discuss procedural fairness in visa cancellation decisions under the Migration Act?', docs=['Case: Sayem v Minister for Immigration and Multicultural Af",
+    "graph_engine": "HippoRAG (Cloud)"
+  },
+  {
+    "query_id": "Q5",
+    "query_type": "precedent-chain",
+    "query": "Was there a case in 2006 that applied legal principles from an earlier native title decision?",
+    "std_latency_ms": 159.2,
+    "std_top3": [
+      [
+        "Worimi v Minister for Lands for New South Wales [2006] FCA 1",
+        0.8533333333333333
+      ],
+      [
+        "Hillig as Administrator of Worimi Local Aboriginal Land Coun",
+        0.6
+      ],
+      [
+        "GORDON CHARLIE v CAPE YORK LAND COUNCIL [2006] FCA 1418 (31 ",
+        0.52
+      ]
+    ],
+    "std_quality_score": 0.658,
+    "graph_latency_ms": 6129.5,
+    "graph_quality_score": 0,
+    "graph_answer_preview": "([QuerySolution(question='Was there a case in 2006 that applied legal principles from an earlier native title decision?', docs=['Case: Woodgate v Keddie [2006] FCA 1728 (13 December 2006)\\nDate: 2006\\",
+    "graph_engine": "HippoRAG (Cloud)"
+  },
+  {
+    "query_id": "Q6",
+    "query_type": "cross-topic",
+    "query": "When did the court consider whether a decision was manifestly unreasonable in the context of administrative law?",
+    "std_latency_ms": 67.9,
+    "std_top3": [
+      [
+        "Beyazkilinc v Manager, Baxter Immigration Receptionand Proce",
+        0.8666666666666667
+      ],
+      [
+        "Choundary v Capital Airport Group Pty Ltd [2006] FCA 1755 (1",
+        0.6
+      ],
+      [
+        "Gant v Commissioner Australian Federal Police [2006] FCA 147",
+        0.5866666666666666
+      ]
+    ],
+    "std_quality_score": 0.684,
+    "graph_latency_ms": 5592.6,
+    "graph_quality_score": 0,
+    "graph_answer_preview": "([QuerySolution(question='When did the court consider whether a decision was manifestly unreasonable in the context of administrative law?', docs=[\"Case: SZHIS v Minister for Immigration and Multicult",
+    "graph_engine": "HippoRAG (Cloud)"
+  },
+  {
+    "query_id": "Q7",
+    "query_type": "semantic",
+    "query": "What legal reasoning has the Court applied when dealing with allegations of misleading or deceptive conduct in commercial disputes?",
+    "std_latency_ms": 161.7,
+    "std_top3": [
+      [
+        "Fortron Automotive Treatments Pty Ltd v Jones [2006] FCA 123",
+        0.8400000000000001
+      ],
+      [
+        "Stora Enso Australia Pty Ltd v CPI Group Limited [2006] FCA ",
+        0.7466666666666666
+      ],
+      [
+        "Stora Enso Australia Pty Ltd v CPI Group Limited [2006] FCA ",
+        0.6533333333333333
+      ]
+    ],
+    "std_quality_score": 0.747,
+    "graph_latency_ms": 6647.3,
+    "graph_quality_score": 0,
+    "graph_answer_preview": "([QuerySolution(question='What legal reasoning has the Court applied when dealing with allegations of misleading or deceptive conduct in commercial disputes?', docs=[\"Case: eBay International AG v Cre",
+    "graph_engine": "HippoRAG (Cloud)"
+  }
+]

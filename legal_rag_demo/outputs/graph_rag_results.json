@@ -1,0 +1,65 @@
+[
+  {
+    "query_id": "Q1",
+    "query_type": "single-fact",
+    "query": "What did the Federal Court decide about trade mark infringement for wine products?",
+    "latency_ms": 3172.2607612609863,
+    "graph_rag_answer": "[No answer]",
+    "graph_rag_raw": "None",
+    "engine": "LightRAG"
+  },
+  {
+    "query_id": "Q2",
+    "query_type": "citation-single",
+    "query": "How did later cases apply the principle from Minister for Immigration and Ethnic Affairs v Teoh?",
+    "latency_ms": 1052.3908138275146,
+    "graph_rag_answer": "[No answer]",
+    "graph_rag_raw": "None",
+    "engine": "LightRAG"
+  },
+  {
+    "query_id": "Q3",
+    "query_type": "multi-hop",
+    "query": "Find cases where the court considered both copyright infringement AND whether an injunction should be granted.",
+    "latency_ms": 1015.3279304504395,
+    "graph_rag_answer": "[No answer]",
+    "graph_rag_raw": "None",
+    "engine": "LightRAG"
+  },
+  {
+    "query_id": "Q4",
+    "query_type": "statute-reference",
+    "query": "Which migration cases discuss procedural fairness in visa cancellation decisions under the Migration Act?",
+    "latency_ms": 1124.2520809173584,
+    "graph_rag_answer": "[No answer]",
+    "graph_rag_raw": "None",
+    "engine": "LightRAG"
+  },
+  {
+    "query_id": "Q5",
+    "query_type": "precedent-chain",
+    "query": "Was there a case in 2006 that applied legal principles from an earlier native title decision?",
+    "latency_ms": 1094.249963760376,
+    "graph_rag_answer": "[No answer]",
+    "graph_rag_raw": "None",
+    "engine": "LightRAG"
+  },
+  {
+    "query_id": "Q6",
+    "query_type": "cross-topic",
+    "query": "When did the court consider whether a decision was manifestly unreasonable in the context of administrative law?",
+    "latency_ms": 1223.0770587921143,
+    "graph_rag_answer": "[No answer]",
+    "graph_rag_raw": "None",
+    "engine": "LightRAG"
+  },
+  {
+    "query_id": "Q7",
+    "query_type": "semantic",
+    "query": "What legal reasoning has the Court applied when dealing with allegations of misleading or deceptive conduct in commercial disputes?",
+    "latency_ms": 1041.4929389953613,
+    "graph_rag_answer": "[No answer]",
+    "graph_rag_raw": "None",
+    "engine": "LightRAG"
+  }
+]

@@ -1,0 +1,621 @@
+[
+  {
+    "query_id": "Q1",
+    "query_type": "single-fact",
+    "query": "What did the Federal Court decide about trade mark infringement for wine products?",
+    "latency_ms": 2085.1380825042725,
+    "results": [
+      {
+        "chunk_idx": 858,
+        "score": 0.76,
+        "case_id": "06_1239",
+        "case_name": "Fortron Automotive Treatments Pty Ltd v Jones [2006] FCA 1239 (14 September 2006)",
+        "case_date": "2006",
+        "catchwords": "service of originating process out of jurisdiction; cause of action based on breach of contract governed by the laws of western australia; breach in thailand; contract claim associated with claims against other parties for misleading or deceptive conduct in contravention of the trade practices act 1974 (cth); claims based on accessorial liability in relation to such contraventions; contract claim within accrued jurisdiction; order 8 applicable; prima facie case made out; leave to serve out of the jurisdiction; practice and procedure",
+        "text_snippet": "mark 'Fortron' in both Australia and Thailand. The date of registration of the trade mark in Thailand was 7 October 1996. Fortron alleges against Gammar that it breached conditions of the distributorship agreement under which: Gammar was obliged not to sell, distribute, manufacture or market in any ...",
+        "citations": [
+          "State of Western Australia v Vetter Trittler Pty Ltd (In liq) (Receiver and Manager Appointed) (1991) 30 FCR 102",
+          "Bannerton Holdings Pty Ltd v Sydbank Soenderjylland A/S (unreported, Fed Ct, 9 February 1996, RD Nicholson J)",
+          "Sydbank Soenderjylland A/S v Bannerton Holdings Pty Ltd (1996) 68 FCR 539",
+          "Bray v F Hoffmann-La Roche Ltd (2003) 130 CR 317"
+        ]
+      },
+      {
+        "chunk_idx": 1983,
+        "score": 0.6,
+        "case_id": "06_1458",
+        "case_name": "Midamarine Pty Ltd v DMC International Pty Ltd [2006] FCA 1458 (3 November 2006)",
+        "case_date": "2006",
+        "catchwords": "interlocutory injunction; whether arguable case raised by the applicant; whether balance of convenience favours the granting of an injunction; whether damages an adequate remedy in the circumstances; injunction granted; whether infringement of a registered design; test for fraudulent imitation; whether copy of product protected by a registered design; whether applicant was owner of copyright in warning label; practice and procedure; intellectual property; copyright",
+        "text_snippet": "1 This is an application by Midamarine Pty Ltd ('the applicant') seeking interlocutory orders restraining DMC International Pty Ltd ('DMC') and David Maxwell Corrick ('Mr Corrick') from infringing Registered Design 151872 ('the Registered Design') for an 'inflatable surfcraft', and from infringing c...",
+        "citations": []
+      },
+      {
+        "chunk_idx": 1880,
+        "score": 0.5599999999999999,
+        "case_id": "06_137",
+        "case_name": "Vans, Inc. v Offprice.Com.Au Pty Ltd [2006] FCA 137 (22 February 2006)",
+        "case_date": "2006",
+        "catchwords": "application for leave to appeal against decision of docket judge refusing an application to enter summary judgment in favour of applicant; no prima facie defence shown on the evidence; whether summary judgment ought to be refused where a respondent merely seeks to put applicant to proof of its case; significance of recent enactment of s 31a of federal court of australia act; effect of the formula 'no reasonable prospect of successfully defending the proceeding'; application for leave to appeal granted.; practice and procedure",
+        "text_snippet": "to several cases in which members of this Court have entered summary judgment in favour of applicants claiming trademark infringement on the basis of, similar evidence to that of Mr Anastacio. Typically, such evidence involves a person familiar with the particular applicant's products inspecting the...",
+        "citations": []
+      },
+      {
+        "chunk_idx": 47,
+        "score": 0.52,
+        "case_id": "06_107",
+        "case_name": "Chief Executive Officer of Customs v Biocontrol Ltd [2006] FCA 107 (16 February 2006)",
+        "case_date": "2006",
+        "catchwords": "appeal from decision of administrative appeals tribunal; parties agreement that tribunal erred in law; consent orders; whether orders appropriate; whether tribunal erred in law; respondent imports isomate pheromones dispensers which disrupt insect mating; identification and classification of products by australian customs service under customs tariff act; whether products \"insecticide\"; meaning of \"insecticide\"; whether products \"similar products\"; meaning of \"similar products\"; \" insecticide \", \" similar products \"; administrative law; words and phrases",
+        "text_snippet": "in its broader context: \"3808 INSECTICIDES, RODENTICIDES, FUNGICIDES, HERBICIDES, ANTI-SPROUTING PRODUCTS AND PLANT-GROWTH REGULATORS, DISINFECTANTS AND SIMILAR PRODUCTS, PUT UP IN FORMS OR PACKINGS FOR RETAIL SALE OR AS PREPARATIONS OR ARTICLES (FOR EXAMPLE, SULPHUR-TREATED BANDS, WICKS AND CANDLES...",
+        "citations": [
+          "Kovalev v Minister for Immigration [1999] FCA 557 ; (2000) 100 FCR 323",
+          "Sanchez v Minister for Immigration and Multicultural Affairs [1999] FCA 265",
+          "Yulianti v Minister for Immigration and Multicultural Affairs [2001] FCA 142",
+          "Xiao v Minister for Immigration [2001] FCA 459 ; (2001) 109 FCR 129",
+          "Re Allan and Repatriation Commission (2003) 77 ALD 140",
+          "Lobo v Minister for Immigration and Multicultural and Indigenous Affairs [2003] FCAFC 168 ; (2003) 132 FCR 93",
+          "WAKM v Minister for Immigration and Multicultural and Indigenous Affairs [2004] FCA 730",
+          "Peacock v Zyfert (1983) 48 CLR 549",
+          "Collector of Customs v Agfa-Gevaert Ltd [1996] HCA 36 ; (1996) 186 CLR 389",
+          "Baxter Healthcare Pty Limited v Comptroller-General of Customs (1997) 72 FCR 467",
+          "Brutus v Cozens [1972] UKHL 6 ; [1973] AC 854",
+          "Hope v Bathurst City Council [1980] HCA 16 ; (1980) 144 CLR 1",
+          "Sharp Corporation of Australia Pty Ltd v Collector of Customs (1994) 59 FCR 6",
+          "Markwell v Wollaston [1906] HCA 91 ; (1906) 4 CLR 141",
+          "Gardner Smith v Collector of Customs Victoria (1986) 66 ALR 377",
+          "Barry R Liggins Pty Ltd v Comptroller-General of Customs (1991) 103 ALR 565",
+          "Toyota Tsusho Australia Pty Ltd v Collector of Customs [1992] FCA 282",
+          "Mattinson v Multiplo Incubators Pty Ltd [1977] 1 NSWLR 368",
+          "Brewarrana Pty Ltd v Commissioner of Highways (No 2) (1973) 6 SASR 541",
+          "Acrow Australia Ltd v Collector of Customs (1986) 12 FCR 129",
+          "Re Bayer v Australia Ltd v Collector of Customs (NSW) (1985) 7 ALN 84"
+        ]
+      },
+      {
+        "chunk_idx": 56,
+        "score": 0.48,
+        "case_id": "06_107",
+        "case_name": "Chief Executive Officer of Customs v Biocontrol Ltd [2006] FCA 107 (16 February 2006)",
+        "case_date": "2006",
+        "catchwords": "appeal from decision of administrative appeals tribunal; parties agreement that tribunal erred in law; consent orders; whether orders appropriate; whether tribunal erred in law; respondent imports isomate pheromones dispensers which disrupt insect mating; identification and classification of products by australian customs service under customs tariff act; whether products \"insecticide\"; meaning of \"insecticide\"; whether products \"similar products\"; meaning of \"similar products\"; \" insecticide \", \" similar products \"; administrative law; words and phrases",
+        "text_snippet": "the subject goods are not of the class or genus to which the products in heading 3808 belong. \" 22 Having found that the products were not classifiable under heading 3808, including in particular sub-heading 3808.10.90, the Tribunal considered other headings in Sch 3. It held that the products could...",
+        "citations": [
+          "Kovalev v Minister for Immigration [1999] FCA 557 ; (2000) 100 FCR 323",
+          "Sanchez v Minister for Immigration and Multicultural Affairs [1999] FCA 265",
+          "Yulianti v Minister for Immigration and Multicultural Affairs [2001] FCA 142",
+          "Xiao v Minister for Immigration [2001] FCA 459 ; (2001) 109 FCR 129",
+          "Re Allan and Repatriation Commission (2003) 77 ALD 140",
+          "Lobo v Minister for Immigration and Multicultural and Indigenous Affairs [2003] FCAFC 168 ; (2003) 132 FCR 93",
+          "WAKM v Minister for Immigration and Multicultural and Indigenous Affairs [2004] FCA 730",
+          "Peacock v Zyfert (1983) 48 CLR 549",
+          "Collector of Customs v Agfa-Gevaert Ltd [1996] HCA 36 ; (1996) 186 CLR 389",
+          "Baxter Healthcare Pty Limited v Comptroller-General of Customs (1997) 72 FCR 467",
+          "Brutus v Cozens [1972] UKHL 6 ; [1973] AC 854",
+          "Hope v Bathurst City Council [1980] HCA 16 ; (1980) 144 CLR 1",
+          "Sharp Corporation of Australia Pty Ltd v Collector of Customs (1994) 59 FCR 6",
+          "Markwell v Wollaston [1906] HCA 91 ; (1906) 4 CLR 141",
+          "Gardner Smith v Collector of Customs Victoria (1986) 66 ALR 377",
+          "Barry R Liggins Pty Ltd v Comptroller-General of Customs (1991) 103 ALR 565",
+          "Toyota Tsusho Australia Pty Ltd v Collector of Customs [1992] FCA 282",
+          "Mattinson v Multiplo Incubators Pty Ltd [1977] 1 NSWLR 368",
+          "Brewarrana Pty Ltd v Commissioner of Highways (No 2) (1973) 6 SASR 541",
+          "Acrow Australia Ltd v Collector of Customs (1986) 12 FCR 129",
+          "Re Bayer v Australia Ltd v Collector of Customs (NSW) (1985) 7 ALN 84"
+        ]
+      }
+    ]
+  },
+  {
+    "query_id": "Q2",
+    "query_type": "citation-single",
+    "query": "How did later cases apply the principle from Minister for Immigration and Ethnic Affairs v Teoh?",
+    "latency_ms": 302.1671772003174,
+    "results": [
+      {
+        "chunk_idx": 297,
+        "score": 0.9466666666666667,
+        "case_id": "06_1374",
+        "case_name": "SZCDA v Minister for Immigration and Multicultural and Indigenous Affairs [2006] FCA 1374 (20 October 2006)",
+        "case_date": "2006",
+        "catchwords": "whether breach established of s 424a(1) of the migration act concerning provision of particulars; whether tribunal's decision contained a separate and independent basis; migration",
+        "text_snippet": "firmly maintained the principle that the point cannot be taken afterwards... . ' The Minister emphasised that the appellants had provided no explanation as to why those new grounds were not raised before Nicholls FM, and moreover that it was not in the interests of other litigants, whose appeals req...",
+        "citations": [
+          "Randhawa v Minister for Immigration Local Government and Ethnic Affairs (1994) 52 FCR 437",
+          "Minister for Immigration and Multicultural and Indigenous Affairs v SGLB [2004] HCA 32 ; (2004) 207 ALR 12",
+          "Prasad v Minister for Immigration and Ethnic Affairs (1985) 6 FCR 155",
+          "Re Minister for Immigration and Multicultural Affairs; Ex parte Durairajasingham [2000] HCA 1 ; (2000) 168 ALR 407",
+          "Coulton v Holcombe [1986] HCA 33 ; (1986) 162 CLR 1",
+          "NAJT v Minister for Immigration and Multicultural and Indigenous Affairs [2005] FCAFC 134 ; (2005) 147 FCR 51",
+          "Minister for Immigration and Ethnic Affairs v Wu Shan Liang [1996] HCA 6 ; (1996) 185 CLR 259",
+          "Minister for Aboriginal Affairs v Peko-Wallsend Ltd [1986] HCA 40 ; (1986) 162 CLR 24",
+          "Minister for Immigration and Multicultural Affairs v Jia [2001] HCA 17 ; (2001) 205 CLR 507",
+          "NAZY v Minister for Immigration and Multicultural and Indigenous Affairs [2005] FCA 744",
+          "SZEEU v Minister for Immigration and Multicultural and Indigenous Affairs [2006] FCAFC 2 ; (2006) 150 FCR 214"
+        ]
+      },
+      {
+        "chunk_idx": 294,
+        "score": 0.92,
+        "case_id": "06_1374",
+        "case_name": "SZCDA v Minister for Immigration and Multicultural and Indigenous Affairs [2006] FCA 1374 (20 October 2006)",
+        "case_date": "2006",
+        "catchwords": "whether breach established of s 424a(1) of the migration act concerning provision of particulars; whether tribunal's decision contained a separate and independent basis; migration",
+        "text_snippet": "applicant at the hearing, and on independent country information available to it. In the statutory context such information was excluded from any obligation to put such information in writing to the applicants by way of s 424A(3)(b) and s 424A(3)(a) respectively... I cannot see that there was any br...",
+        "citations": [
+          "Randhawa v Minister for Immigration Local Government and Ethnic Affairs (1994) 52 FCR 437",
+          "Minister for Immigration and Multicultural and Indigenous Affairs v SGLB [2004] HCA 32 ; (2004) 207 ALR 12",
+          "Prasad v Minister for Immigration and Ethnic Affairs (1985) 6 FCR 155",
+          "Re Minister for Immigration and Multicultural Affairs; Ex parte Durairajasingham [2000] HCA 1 ; (2000) 168 ALR 407",
+          "Coulton v Holcombe [1986] HCA 33 ; (1986) 162 CLR 1",
+          "NAJT v Minister for Immigration and Multicultural and Indigenous Affairs [2005] FCAFC 134 ; (2005) 147 FCR 51",
+          "Minister for Immigration and Ethnic Affairs v Wu Shan Liang [1996] HCA 6 ; (1996) 185 CLR 259",
+          "Minister for Aboriginal Affairs v Peko-Wallsend Ltd [1986] HCA 40 ; (1986) 162 CLR 24",
+          "Minister for Immigration and Multicultural Affairs v Jia [2001] HCA 17 ; (2001) 205 CLR 507",
+          "NAZY v Minister for Immigration and Multicultural and Indigenous Affairs [2005] FCA 744",
+          "SZEEU v Minister for Immigration and Multicultural and Indigenous Affairs [2006] FCAFC 2 ; (2006) 150 FCR 214"
+        ]
+      },
+      {
+        "chunk_idx": 1559,
+        "score": 0.7066666666666668,
+        "case_id": "06_1140",
+        "case_name": "SZCNP v Minister for Immigration and Multicultural Affairs [2006] FCA 1140 (29 August 2006)",
+        "case_date": "2006",
+        "catchwords": "application for protection visa refused; whether tribunal complied with s 424a; whether tribunal relied on positive statements or mere omissions in information given by appellant in original application; whether appellant republished information given in original application; appeal dismissed with costs; migration",
+        "text_snippet": "Multicultural and Indigenous Affairs [2006] FCA 435. This issue was also raised by Weinberg J in SZEEU v Minister for Immigration and Multicultural and Indigenous Affairs [2006] FCAFC 2. At [175] - [180] , his Honour considered the meaning and significance of the expression \"information\", and in sub...",
+        "citations": []
+      },
+      {
+        "chunk_idx": 396,
+        "score": 0.6666666666666666,
+        "case_id": "06_1478",
+        "case_name": "Sayem v Minister for Immigration and Multicultural Affairs [2006] FCA 1478 (9 November 2006)",
+        "case_date": "2006",
+        "catchwords": "appeal from federal magistrates court judgment affirming migration review tribunal decision; breach of condition 8202; student visa cancelled pursuant to s 116 of the migration act 1958 (cth) on ground of failure to achieve satisfactory academic result; whether jurisdictional error established; migration",
+        "text_snippet": "and reg 2.43(2) was to remove any discretion and make visa cancellation mandatory in the case of a breach of any of the conditions referred to in reg 2.43(2). 20 In that regard his Honour referred to the Full Court of this Court's discussion of the effect of the provisions in Morsed v Minister for I...",
+        "citations": [
+          "Gerhard v Minister for Immigration and Multicultural and Indigenous Affairs [2003] FCA 495",
+          "Humayun v Minister for Immigration and Multicultural and Indigenous Affairs [2006] FCAFC 35 ; (2006) 149 FCR 558",
+          "Minister for Immigration and Ethnic Affairs v Wu Shan Liang [1996] HCA 6 ; (1996) 185 CLR 259",
+          "Minister for Immigration and Multicultural and Indigenous Affairs v Yu [2004] FCAFC 333 ; (2004) 141 FCR 448",
+          "Minister for Immigration and Multicultural and Indigenous Affairs v Zhou [2006] FCAFC 96 ; (2006) 152 FCR 115",
+          "Morsed v Minister for Immigration and Multicultural and Indigenous Affairs [2005] FCAFC 193 ; (2005) 88 ALD 90",
+          "Tian v Minister for Immigration and Multicultural and Indigenous Affairs [2004] FCAFC 238",
+          "Uddin v Minister for Immigration and Multicultural and Indigenous Affairs [2005] FMCA 841",
+          "Zhou v Minister for Immigration and Multicultural and Indigenous Affairs [2004] FCA 1078 ; (2004) 139 FCR 60"
+        ]
+      },
+      {
+        "chunk_idx": 302,
+        "score": 0.48,
+        "case_id": "06_1374",
+        "case_name": "SZCDA v Minister for Immigration and Multicultural and Indigenous Affairs [2006] FCA 1374 (20 October 2006)",
+        "case_date": "2006",
+        "catchwords": "whether breach established of s 424a(1) of the migration act concerning provision of particulars; whether tribunal's decision contained a separate and independent basis; migration",
+        "text_snippet": "in s 424A(3)(b) ' , and in order for such information to fall within that exception 'it must be put forward in chief, the assumption being that by doing so the applicant is aware of the significance of the information'. That dictum of Jacobson J was subsequently followed by a Full Federal Court in S...",
+        "citations": [
+          "Randhawa v Minister for Immigration Local Government and Ethnic Affairs (1994) 52 FCR 437",
+          "Minister for Immigration and Multicultural and Indigenous Affairs v SGLB [2004] HCA 32 ; (2004) 207 ALR 12",
+          "Prasad v Minister for Immigration and Ethnic Affairs (1985) 6 FCR 155",
+          "Re Minister for Immigration and Multicultural Affairs; Ex parte Durairajasingham [2000] HCA 1 ; (2000) 168 ALR 407",
+          "Coulton v Holcombe [1986] HCA 33 ; (1986) 162 CLR 1",
+          "NAJT v Minister for Immigration and Multicultural and Indigenous Affairs [2005] FCAFC 134 ; (2005) 147 FCR 51",
+          "Minister for Immigration and Ethnic Affairs v Wu Shan Liang [1996] HCA 6 ; (1996) 185 CLR 259",
+          "Minister for Aboriginal Affairs v Peko-Wallsend Ltd [1986] HCA 40 ; (1986) 162 CLR 24",
+          "Minister for Immigration and Multicultural Affairs v Jia [2001] HCA 17 ; (2001) 205 CLR 507",
+          "NAZY v Minister for Immigration and Multicultural and Indigenous Affairs [2005] FCA 744",
+          "SZEEU v Minister for Immigration and Multicultural and Indigenous Affairs [2006] FCAFC 2 ; (2006) 150 FCR 214"
+        ]
+      }
+    ]
+  },
+  {
+    "query_id": "Q3",
+    "query_type": "multi-hop",
+    "query": "Find cases where the court considered both copyright infringement AND whether an injunction should be granted.",
+    "latency_ms": 162.86206245422363,
+    "results": [
+      {
+        "chunk_idx": 1138,
+        "score": 0.7200000000000001,
+        "case_id": "06_1219",
+        "case_name": "Austal Ships Pty Ltd (ACN 079 160 679) v Thurlow [2006] FCA 1219 (7 September 2006)",
+        "case_date": "2006",
+        "catchwords": "preliminary discovery; to ascertain prospective respondents; to ascertain whether right to obtain relief; confidential internal research report; procured by employee of competitor; published to third parties to disparage applicant's product; former employee of applicant now working for competitor; criteria for preliminary discovery satisfied; orders made; practice and procedure",
+        "text_snippet": "applicant would assist in making the decision --- Court may order that that person shall make discovery to the applicant of any document of the kind described in paragraph (c). ' Whether preliminary discovery should be ordered The discovery orders sought rely upon both O 15A r 3 and O 15A r 6. The f...",
+        "citations": [
+          "East Grace Corporation v Xing (No 2) [2005] FCA 1266"
+        ]
+      },
+      {
+        "chunk_idx": 1406,
+        "score": 0.6000000000000001,
+        "case_id": "06_1056",
+        "case_name": "Leafbusters Pty Ltd v Four Seasons Gutter Protection Pty Ltd [2006] FCA 1056 (16 August 2006)",
+        "case_date": "2006",
+        "catchwords": "copyright injunction; interlocutory injunction",
+        "text_snippet": "cease using any copyright material of Leafbusters that could be accurately identified\". Orders 25 There will be an order for an interlocutory injunction in the terms indicated above 26 There will be an order that the costs be reserved. Although Leafbusters complain, with some justification of Four S...",
+        "citations": []
+      },
+      {
+        "chunk_idx": 1998,
+        "score": 0.6,
+        "case_id": "06_1458",
+        "case_name": "Midamarine Pty Ltd v DMC International Pty Ltd [2006] FCA 1458 (3 November 2006)",
+        "case_date": "2006",
+        "catchwords": "interlocutory injunction; whether arguable case raised by the applicant; whether balance of convenience favours the granting of an injunction; whether damages an adequate remedy in the circumstances; injunction granted; whether infringement of a registered design; test for fraudulent imitation; whether copy of product protected by a registered design; whether applicant was owner of copyright in warning label; practice and procedure; intellectual property; copyright",
+        "text_snippet": "passed to them. I note, also, that the products are not perishable, and I have given directions so that there can be a final trial on the questions of infringement and validity heard in early December of this year. 43 I acknowledge that the issue of an injunction will cause loss or injury to DMC, bu...",
+        "citations": []
+      },
+      {
+        "chunk_idx": 1997,
+        "score": 0.5599999999999999,
+        "case_id": "06_1458",
+        "case_name": "Midamarine Pty Ltd v DMC International Pty Ltd [2006] FCA 1458 (3 November 2006)",
+        "case_date": "2006",
+        "catchwords": "interlocutory injunction; whether arguable case raised by the applicant; whether balance of convenience favours the granting of an injunction; whether damages an adequate remedy in the circumstances; injunction granted; whether infringement of a registered design; test for fraudulent imitation; whether copy of product protected by a registered design; whether applicant was owner of copyright in warning label; practice and procedure; intellectual property; copyright",
+        "text_snippet": "the respondents have decided to import and distribute the DMC product with their eyes open to the likely consequences of so doing. 40 It was submitted by Mr Burley of counsel on behalf of the applicant that, ' No reasonable trader, having received the sales pitch from Mr Binkin [in June 2005] for th...",
+        "citations": []
+      },
+      {
+        "chunk_idx": 840,
+        "score": 0.52,
+        "case_id": "06_1197",
+        "case_name": "Natural Floor Covering Centre Pty Ltd v Monamy (No 4) [2006] FCA 1197 (29 May 2006)",
+        "case_date": "2006",
+        "catchwords": "trade marks and trade names; similar marks and goods and services of the same description; substantial identity; disobedience of court orders; construction of order; where respondent unrepresented at previous hearing and limited reopening sought; judgments and orders; construction and interpretation; contempt proceedings; use of surrounding circumstances; where respondent unrepresented at previous hearing and limited reopening sought; intellectual property; contempt of court; practice",
+        "text_snippet": "order that might give rise to a reasonable doubt as to whether there had been a breach of it as I found. I am of the opinion that in the circumstances of the proceedings, the respondent has shown that there is a matter calling for review ( Smith v New South Wales Bar Association (1992) 176 CLR at 26...",
+        "citations": [
+          "Athens v Randwick City Council [2005] NSWCA 317 ; (2005) 64 NSWLR 58",
+          "Natural Floor Covering Centre v Monamy (No 3) [2006] FCA 602",
+          "Smith v The New South Wales Bar Association [1992] HCA 36 ; (1992) 176 CLR 256",
+          "The Shell Co of Australia Limited v Esso Standard Oil (Australia Limited) [1961] HCA 75 ; (1963) 109 CLR 407"
+        ]
+      }
+    ]
+  },
+  {
+    "query_id": "Q4",
+    "query_type": "statute-reference",
+    "query": "Which migration cases discuss procedural fairness in visa cancellation decisions under the Migration Act?",
+    "latency_ms": 192.34299659729004,
+    "results": [
+      {
+        "chunk_idx": 2340,
+        "score": 0.8933333333333333,
+        "case_id": "06_1028",
+        "case_name": "Cheng v Minister for Immigration and Multicultural and Indigenous Affairs [2006] FCA 1028 (9 August 2006)",
+        "case_date": "2006",
+        "catchwords": "student visa; unsatisfactory academic performance; breach of condition 8202; cancellation of visa under s 116 of migration act 1958 (cth); whether representations made in notice issued under s 20 of the education services for overseas students act 2000 (cth) gave rise to procedural unfairness; migration",
+        "text_snippet": "issue of a s 119 Notice. It does not avail the applicant to impugn the procedural fairness of a process which is legally unrelated to the process which led to the impugned decision, namely, the cancellation of the visa under s 116 of the Act. 66 The applicant's visa was cancelled pursuant to s 116 o...",
+        "citations": []
+      },
+      {
+        "chunk_idx": 1333,
+        "score": 0.88,
+        "case_id": "06_1028",
+        "case_name": "Cheng v Minister for Immigration and Multicultural and Indigenous Affairs [2006] FCA 1028 (9 August 2006)",
+        "case_date": "2006",
+        "catchwords": "student visa; unsatisfactory academic performance; breach of condition 8202; cancellation of visa under s 116 of migration act 1958 (cth); whether representations made in notice issued under s 20 of the education services for overseas students act 2000 (cth) gave rise to procedural unfairness; migration",
+        "text_snippet": "issue of a s 119 Notice. It does not avail the applicant to impugn the procedural fairness of a process which is legally unrelated to the process which led to the impugned decision, namely, the cancellation of the visa under s 116 of the Act. 66 The applicant's visa was cancelled pursuant to s 116 o...",
+        "citations": []
+      },
+      {
+        "chunk_idx": 395,
+        "score": 0.6,
+        "case_id": "06_1478",
+        "case_name": "Sayem v Minister for Immigration and Multicultural Affairs [2006] FCA 1478 (9 November 2006)",
+        "case_date": "2006",
+        "catchwords": "appeal from federal magistrates court judgment affirming migration review tribunal decision; breach of condition 8202; student visa cancelled pursuant to s 116 of the migration act 1958 (cth) on ground of failure to achieve satisfactory academic result; whether jurisdictional error established; migration",
+        "text_snippet": "Hou [2002] FCA 574 and Minister for Immigration and Multicultural Affairs v Nguyen [2002] FCA 460). ... Given the finding of a relevant breach, the combined operation of subsection 116(3) and regulation 2.43 requires that the visa held by the review applicant be cancelled. The delegate's decision to...",
+        "citations": [
+          "Gerhard v Minister for Immigration and Multicultural and Indigenous Affairs [2003] FCA 495",
+          "Humayun v Minister for Immigration and Multicultural and Indigenous Affairs [2006] FCAFC 35 ; (2006) 149 FCR 558",
+          "Minister for Immigration and Ethnic Affairs v Wu Shan Liang [1996] HCA 6 ; (1996) 185 CLR 259",
+          "Minister for Immigration and Multicultural and Indigenous Affairs v Yu [2004] FCAFC 333 ; (2004) 141 FCR 448",
+          "Minister for Immigration and Multicultural and Indigenous Affairs v Zhou [2006] FCAFC 96 ; (2006) 152 FCR 115",
+          "Morsed v Minister for Immigration and Multicultural and Indigenous Affairs [2005] FCAFC 193 ; (2005) 88 ALD 90",
+          "Tian v Minister for Immigration and Multicultural and Indigenous Affairs [2004] FCAFC 238",
+          "Uddin v Minister for Immigration and Multicultural and Indigenous Affairs [2005] FMCA 841",
+          "Zhou v Minister for Immigration and Multicultural and Indigenous Affairs [2004] FCA 1078 ; (2004) 139 FCR 60"
+        ]
+      },
+      {
+        "chunk_idx": 2343,
+        "score": 0.56,
+        "case_id": "06_1028",
+        "case_name": "Cheng v Minister for Immigration and Multicultural and Indigenous Affairs [2006] FCA 1028 (9 August 2006)",
+        "case_date": "2006",
+        "catchwords": "student visa; unsatisfactory academic performance; breach of condition 8202; cancellation of visa under s 116 of migration act 1958 (cth); whether representations made in notice issued under s 20 of the education services for overseas students act 2000 (cth) gave rise to procedural unfairness; migration",
+        "text_snippet": "the attendance by the visa holder at the departmental office in response to a s 20 Notice led to the issue of a s 119 Notice under the Act. As the impugned decision was made under s 116 of the Act, it does not, therefore, avail the applicant to complain of procedural unfairness in relation to a proc...",
+        "citations": []
+      },
+      {
+        "chunk_idx": 1725,
+        "score": 0.5599999999999999,
+        "case_id": "06_1298",
+        "case_name": "SZBOI v Minister for Immigration and Multicultural Affairs [2006] FCA 1298 (3 October 2006)",
+        "case_date": "2006",
+        "catchwords": "judicial review; protection visa; refugee review tribunal; application for judicial review in federal magistrates court; dismissal of application by consent; attempt to reinstate application 21 months later; application for reinstatement dismissed; application for leave to appeal against dismissal; leave refused; migration",
+        "text_snippet": "and filed in the Federal Magistrates Court on 20 July 2004. On 21 July 2004 Raphael FM made orders dismissing the application for judicial review accordingly. 3 The applicant's solicitor, on 16 September 2004, submitted an application to the Minister under s 417 of the Migration Act 1958 (Cth) (the ...",
+        "citations": []
+      }
+    ]
+  },
+  {
+    "query_id": "Q5",
+    "query_type": "precedent-chain",
+    "query": "Was there a case in 2006 that applied legal principles from an earlier native title decision?",
+    "latency_ms": 159.20376777648926,
+    "results": [
+      {
+        "chunk_idx": 418,
+        "score": 0.8533333333333333,
+        "case_id": "06_1770",
+        "case_name": "Worimi v Minister for Lands for New South Wales [2006] FCA 1770 (19 December 2006)",
+        "case_date": "2006",
+        "catchwords": "application to strike out claimant application; relevance of evidence given in earlier proceedings; claim group consisting of the applicant and his immediate family; whether claim group comprises the whole of the persons with native title rights; assertion that others had not been taught traditional laws and customs and do not hold native title rights; no findings as to persons who observe traditional laws and customs on a strike out application; evidence to be read on the view most favourable to applicant; evidence of traditional law and custom is that additional persons should be included in claim group; applicant not authorised by those persons; applicant not entitled to make application pursuant to s 61(1) of the native title act 1993 (cth); native title",
+        "text_snippet": "group identified in the proposed application considered in Hillig (No 2). 3 In Hillig (No 2) at [60] I discussed whether s 61(1) of the Native Title Act 1993 (Cth) ('the Act') requires the claim group to consist of the whole group of persons who hold native title over an area or whether it can compr...",
+        "citations": [
+          "Bodney v Bropho [2004] FCAFC 226 ; (2004) 140 FCR 77",
+          "Colbung v Western Australia [2003] FCA 774",
+          "De Rose v South Australia (No 2) [2005] FCAFC 110 ; (2005) 145 FCR 290",
+          "General Steel Industries Inc v Commissioner for Railways (NSW) [1964] HCA 69 ; (1964) 112 CLR 125",
+          "Hillig as Administrator of Worimi Local Aboriginal Land Council v Minister for Lands for the State of New South Wales (No 2) [2006] FCA 1115",
+          "Landers v State of South Australia (2003) 128 FCR 49",
+          "Lindon v Commonwealth of Australia (No 2) [1996] HCA 14 ; (1996) 136 ALR 251",
+          "Risk v National Native Title Tribunal [2000] FCA 1589"
+        ]
+      },
+      {
+        "chunk_idx": 835,
+        "score": 0.6,
+        "case_id": "06_1184",
+        "case_name": "Hillig as Administrator of Worimi Local Aboriginal Land Council v NSW Native Title Services Ltd [2006] FCA 1184 (1 September 2006)",
+        "case_date": "2006",
+        "catchwords": "non-claimant application; unopposed; no native title exists in relation to the land; native title",
+        "text_snippet": "title in relation to the land (s 13(1)(a)), or evidence of any native title determination application having been made in relation to the whole or a part of the land. There is no evidence before the Court of any native title rights or interests in the land. Nor, in circumstances where the provisions...",
+        "citations": [
+          "Deniliquin Local Aboriginal Land Council [2001] FCA 609",
+          "Kennedy v Queensland (2002) 190 ALR 707",
+          "Peter Hillig in his capacity as administrator of Worimi Local Aboriginal Land Council v Minister for Lands for the State of NSW [2005] FCA 1712",
+          "Peter Hillig in his capacity as administrator of Worimi Local Aboriginal Land Council v Minister for Lands for the State of NSW [2005] FCA 1713"
+        ]
+      },
+      {
+        "chunk_idx": 2567,
+        "score": 0.52,
+        "case_id": "06_1418",
+        "case_name": "GORDON CHARLIE v CAPE YORK LAND COUNCIL [2006] FCA 1418 (31 October 2006)",
+        "case_date": "2006",
+        "catchwords": "application for an interim injunction to restrain the conduct of an authorisation meeting at hope vale convened by the cape york land council in connection with a native title determination application by the dingaal claim group.; native title",
+        "text_snippet": "251B(b) of the Act to make the application and be appointed as applicants on behalf of the claim group in lieu of Gordon Charlie and Jonathon Charlie. Cooper J made an order pursuant to s 66B(1) of the Act replacing Gordon Charlie and Jonathon Charlie as authorised applicants and made an order grant...",
+        "citations": []
+      },
+      {
+        "chunk_idx": 1952,
+        "score": 0.48,
+        "case_id": "06_1418",
+        "case_name": "GORDON CHARLIE v CAPE YORK LAND COUNCIL [2006] FCA 1418 (31 October 2006)",
+        "case_date": "2006",
+        "catchwords": "application for an interim injunction to restrain the conduct of an authorisation meeting at hope vale convened by the cape york land council in connection with a native title determination application by the dingaal claim group.; native title",
+        "text_snippet": "251B(b) of the Act to make the application and be appointed as applicants on behalf of the claim group in lieu of Gordon Charlie and Jonathon Charlie. Cooper J made an order pursuant to s 66B(1) of the Act replacing Gordon Charlie and Jonathon Charlie as authorised applicants and made an order grant...",
+        "citations": []
+      },
+      {
+        "chunk_idx": 437,
+        "score": 0.44,
+        "case_id": "06_1770",
+        "case_name": "Worimi v Minister for Lands for New South Wales [2006] FCA 1770 (19 December 2006)",
+        "case_date": "2006",
+        "catchwords": "application to strike out claimant application; relevance of evidence given in earlier proceedings; claim group consisting of the applicant and his immediate family; whether claim group comprises the whole of the persons with native title rights; assertion that others had not been taught traditional laws and customs and do not hold native title rights; no findings as to persons who observe traditional laws and customs on a strike out application; evidence to be read on the view most favourable to applicant; evidence of traditional law and custom is that additional persons should be included in claim group; applicant not authorised by those persons; applicant not entitled to make application pursuant to s 61(1) of the native title act 1993 (cth); native title",
+        "text_snippet": "in a claim for native title rights and interests merely because other Aboriginal peoples have acknowledged and observed the relevant traditional laws and customs, even if by those laws and customs observed by others, the claimant group \"possessed\" native title rights. The Court observed that the pos...",
+        "citations": [
+          "Bodney v Bropho [2004] FCAFC 226 ; (2004) 140 FCR 77",
+          "Colbung v Western Australia [2003] FCA 774",
+          "De Rose v South Australia (No 2) [2005] FCAFC 110 ; (2005) 145 FCR 290",
+          "General Steel Industries Inc v Commissioner for Railways (NSW) [1964] HCA 69 ; (1964) 112 CLR 125",
+          "Hillig as Administrator of Worimi Local Aboriginal Land Council v Minister for Lands for the State of New South Wales (No 2) [2006] FCA 1115",
+          "Landers v State of South Australia (2003) 128 FCR 49",
+          "Lindon v Commonwealth of Australia (No 2) [1996] HCA 14 ; (1996) 136 ALR 251",
+          "Risk v National Native Title Tribunal [2000] FCA 1589"
+        ]
+      }
+    ]
+  },
+  {
+    "query_id": "Q6",
+    "query_type": "cross-topic",
+    "query": "When did the court consider whether a decision was manifestly unreasonable in the context of administrative law?",
+    "latency_ms": 67.94309616088867,
+    "results": [
+      {
+        "chunk_idx": 162,
+        "score": 0.8666666666666667,
+        "case_id": "06_1368",
+        "case_name": "Beyazkilinc v Manager, Baxter Immigration Receptionand Processing Centre [2006] FCA 1368 (20 October 2006)",
+        "case_date": "2006",
+        "catchwords": "unlawful non-citizens; detention pending removal from australia; where applicant alleges it is not reasonably practicable to remove; objection to jurisdiction; whether removal from australia a privative clause decision within the meaning of migration act 1958 (cth); whether migration act 1958 (cth) s 476a prevents federal court from entertaining claim for relief founded on jurisdictional error or tort; where concurrent claim in tort against officer of the commonwealth within the meaning of s 39b of the judiciary act 1903 (cth); whether s 476a of the migration act 1958 (cth) overcome by federal court's accrued jurisdiction.; whether 'reasonable practicability' of removal a jurisdictional fact; factors to be considered in assessing whether a factual reference is a jurisdictional fact to be finally determined by a court.; immigration; administrative law",
+        "text_snippet": "as matters an officer may taken into account in determining whether it is reasonably practicable to remove an unlawful non-citizen matters such as whether another country will admit the person, whether it can admit the person and the physical condition of a person facing removal (at 166[69]). There ...",
+        "citations": [
+          "Al-Kateb v Godwin [2004] HCA 37 ; (2004) 219 CLR 562",
+          "Australian Heritage Commission v Mount Isa Mines Ltd [1997] HCA 10 ; (1997) 187 CLR 297",
+          "Australian Heritage Commission v Mount Isa Mines Ltd (1995) 60 FCR 456",
+          "Buck v Comcare (1996) 66 FCR 359",
+          "Cabal v Attorney-General of the Commonwealth [2001] FCA 583 ; (2001) 113 FCR 154",
+          "Dey v Victorian Railways Commissioners [1949] HCA 1 ; (1949) 78 CLR 62",
+          "General Steel Industries Inc v Commissioner for Railways (NSW) [1964] HCA 69 ; (1964) 112 CLR 125",
+          "M38/2002 v Minister for Immigration and Multicultural and Indigenous Affairs [2003] FCAFC 131 ; (2003) 131 FCR 146",
+          "Minister for Immigration and Multicultural and Indigenous Affairs v Al Masri [2003] FCAFC 70 ; (2003) 126 FCR 54",
+          "NATB v Minister for Immigration and Multicultural and Indigenous Affairs [2003] FCAFC 292 ; (2003) 133 FCR 506",
+          "Parisienne Basket Shoes Pty Ltd v Whyte [1938] HCA 7 ; (1938) 59 CLR 369",
+          "Plaintiff S157/2002 v Commonwealth [2003] HCA 2 ; (2003) 211 CLR 476",
+          "PMT Partners Pty Ltd (In Liq) v Australian National Parks and Wildlife Service [1995] HCA 36 ; (1995) 184 CLR 301",
+          "Secretary, Department of Immigration and Multicultural and Indigenous Affairs v Mastipour (2004) 206 ALR 83",
+          "WAJZ v Minister for Immigration and Multicultural and Indigenous Affairs (No 2) (2004) 84 ALD 655"
+        ]
+      },
+      {
+        "chunk_idx": 561,
+        "score": 0.6,
+        "case_id": "06_1755",
+        "case_name": "Choundary v Capital Airport Group Pty Ltd [2006] FCA 1755 (18 December 2006)",
+        "case_date": "2006",
+        "catchwords": "whether prima facie case of interference with the course of justice; whether prima facie case of breach of discovery order and breach of subpoena; contempt",
+        "text_snippet": "of justice'. Any finding of intention would be so speculative that it would not be beyond reasonable doubt. 21 It is submitted in this appeal that the Federal Magistrate erred in his approach to the question by coming to his own decision as to whether the charge was proved beyond reasonable doubt, r...",
+        "citations": [
+          "Amalgamated Television Services Pty Ltd v Marsden [2001] NSWCA 32 ; (2001) 122 A Crim R 166",
+          "Australasian Meat Industry Employees' Union and Others v Mudginberri Station Pty Limited [1986] HCA 46 ; (1986) 161 CLR 98",
+          "Haw Tua Tau v Public Prosecutor [1982] AC 136",
+          "Krakowski v Eurolynx Properties Ltd [1994] HCA 22 ; (1995) 183 CLR 563",
+          "May v O'Sullivan [1955] HCA 38 ; (1955) 92 CLR 654",
+          "R v AC Hatrick Chemicals Pty Ltd (2005) 152 A Crim R 384",
+          "Tesco Supermarkets Ltd v Nattrass [1971] UKHL 1 ; [1972] AC 153"
+        ]
+      },
+      {
+        "chunk_idx": 7,
+        "score": 0.5866666666666666,
+        "case_id": "06_1475",
+        "case_name": "Gant v Commissioner Australian Federal Police [2006] FCA 1475 (10 November 2006)",
+        "case_date": "2006",
+        "catchwords": "search warrants; application for an order to review brought under administrative decisions (judicial review) act 1977 (cth) (adjr act) for review of decision to obtain a search warrant issued under s 85ze crimes act 1914 (cth); objection to competency; application of s 9a adjr act; whether s 9a adjr act excludes the review of this decision from the jurisdiction of the federal court; whether application is in relation to a criminal justice proceeding decision related to an offence already before a court; whether decision to obtain a search warrant is a related criminal justice process decision; whether decision to seek to obtain a search warrant is a decision made under an enactment; application out of time; whether leave can be granted for an extension of time 22 months after expiration of time limit; 'decision', 'in connection with', 'in relation to', 'conduct'; administrative law; practice and procedure; words and phrases",
+        "text_snippet": "required by law to be observed in connection with the making of the decision were not observed; (c) that the person who purported to make the decision did not have jurisdiction to make the decision; (d) that the decision was not authorized by the enactment in pursuance of which it was purported to b...",
+        "citations": [
+          "Australian Broadcasting Tribunal v Bond [1990] HCA 33 ; (1990) 170 CLR 321",
+          "Australian Communications Network Pty Ltd v Australian Competition and Consumer Commission [2005] FCAFC 221",
+          "Boylan Nominees Pty Ltd v Williams Refrigeration Australia Pty Ltd [2006] NSWCA 100",
+          "Brown v Rezitis [1970] HCA 56 ; (1970) 127 CLR 157",
+          "Chief Executive Officer of Customs v Jiang [2001] FCA 145 ; [2001] 111 FCR 395",
+          "Collector of Customs v Cliffs Robe River Iron Associates (1985) 7 FCR",
+          "Ferris v Commonwealth Director of Quarantine (1991) 29 FCR 147",
+          "Griffith University v Tang [2005] HCA 7 ; (2005) 221 CLR 99",
+          "Harris v Commissioner of Taxation (Cth) [2002] FCAFC 226",
+          "Harts Australia Ltd v The Commissioner, Australian Federal Police [2001] FCA 175",
+          "Health Insurance Commission v Freeman (1998) 158 ALR 267",
+          "Hunter Valley Developments Pty Ltd v Cohen (1984) 3 FCR 344",
+          "Jilani v Wilhelm [2005] FCAFC 269 ; [2005] 148 FCR 255",
+          "Minister for Immigration and Multicultural Affairs v Mohammad [2000] FCA 1275",
+          "Minister for Immigration and Multicultural Affairs v Ozmanian (1996) 71 FCR 1",
+          "O'Grady v Northern Queensland Co Ltd [1990] HCA 16 ; (1990) 169 CLR 356",
+          "Our Town FM Pty Ltd v Australian Broadcasting Tribunal (1987) 77 ALR 577",
+          "Ozmanian v Minister for Immigration, Local Government and Ethnic Affairs (1996) 137 ALR 103",
+          "PMT Partners Pty Ltd (in liq) v Australian National Parks and Wildlife Services [1995] HCA 36 ; (1995) 184 CLR 301",
+          "Re Nanaimo Community Hotel Ltd [1944] 4 DLR 638",
+          "Salerno v National Crime Authority (1997) 75 FCR 133",
+          "Wilhelm v McKay [2005] FCA 792",
+          "Woodside Energy Ltd v Commissioner of Taxation [2006] FCA 1303"
+        ]
+      },
+      {
+        "chunk_idx": 1065,
+        "score": 0.5066666666666667,
+        "case_id": "06_1347",
+        "case_name": "Alotoom v Minister for Immigration and Multiculturaland Indigenous Affairs [2006] FCA 1347 (13 October 2006)",
+        "case_date": "2006",
+        "catchwords": "applicant outside of australia; refusal of grant of citizenship based on discretion in australian citizenship act 1948 (cth); time spent in australia since grant of permanent residency not sufficient to exercise discretion in favour of applicant; application of policy to discretion; inflexible application of policy; consideration of irrelevant considerations; unreasonableness.; citizenship",
+        "text_snippet": "refuse his application was unreasonable in the sense considered in Associated Provincial Picture Houses Ltd v Wednesbury Corporation [1947] EWCA Civ 1 ; [1948] 1 KB 223. FINDINGS Reason for the appellant's absence from Australia 20 As to the first ground of appeal, the finding challenged is a findin...",
+        "citations": [
+          "Minister for Immigration and Multicultural Affairs v Eshetu [1999] HCA 21 ; (1999) 197 CLR 611",
+          "Re Dainty and Minister for Immigration and Ethnic Affairs (1987) 6 AAR 259"
+        ]
+      },
+      {
+        "chunk_idx": 1156,
+        "score": 0.48,
+        "case_id": "06_1260",
+        "case_name": "Koosasi v Minister for Immigration and Multicultural Affairs [2006] FCA 1260 (21 September 2006)",
+        "case_date": "2006",
+        "catchwords": "cancellation of business visa pursuant to s 134(1) of the act; finding by tribunal that the enterprise was not an 'eligible business' within the meaning of the act; whether tribunal asked itself the right questions; whether tribunal found the enterprise was a 'business'; whether tribunal looked to state of affairs of the enterprise as at the date of cancellation of the visa in determining whether it was an 'eligible business'; held: tribunal overlooked the requirement to determine whether it was reasonable to believe the enterprise was resulting in one or more of the outcomes identified in the definition of 'eligible business' .; migration",
+        "text_snippet": "bound to determine if at the time of the decision under review such business is resulting or will result in one of the criteria set out in the definition of \"eligible business\" in s. 134(10) of the Act . ' 5 The parties are in understandable agreement that the terms of the statutory definition of 'e...",
+        "citations": [
+          "Hope v Bathurst City Council [1980] HCA 16 ; (1980) 144 CLR 1"
+        ]
+      }
+    ]
+  },
+  {
+    "query_id": "Q7",
+    "query_type": "semantic",
+    "query": "What legal reasoning has the Court applied when dealing with allegations of misleading or deceptive conduct in commercial disputes?",
+    "latency_ms": 161.74697875976562,
+    "results": [
+      {
+        "chunk_idx": 860,
+        "score": 0.8400000000000001,
+        "case_id": "06_1239",
+        "case_name": "Fortron Automotive Treatments Pty Ltd v Jones [2006] FCA 1239 (14 September 2006)",
+        "case_date": "2006",
+        "catchwords": "service of originating process out of jurisdiction; cause of action based on breach of contract governed by the laws of western australia; breach in thailand; contract claim associated with claims against other parties for misleading or deceptive conduct in contravention of the trade practices act 1974 (cth); claims based on accessorial liability in relation to such contraventions; contract claim within accrued jurisdiction; order 8 applicable; prima facie case made out; leave to serve out of the jurisdiction; practice and procedure",
+        "text_snippet": "of the Act as pleaded at pars 56 to 58 of the statement of claim. (d) Peter Matthews --- a claim for damages based on Mr Matthews' alleged accessorial liability for Gold Leaf Enterprises misleading or deceptive conduct; (e) Donna Matthews --- a claim for damages based on her alleged accessorial liab...",
+        "citations": [
+          "State of Western Australia v Vetter Trittler Pty Ltd (In liq) (Receiver and Manager Appointed) (1991) 30 FCR 102",
+          "Bannerton Holdings Pty Ltd v Sydbank Soenderjylland A/S (unreported, Fed Ct, 9 February 1996, RD Nicholson J)",
+          "Sydbank Soenderjylland A/S v Bannerton Holdings Pty Ltd (1996) 68 FCR 539",
+          "Bray v F Hoffmann-La Roche Ltd (2003) 130 CR 317"
+        ]
+      },
+      {
+        "chunk_idx": 810,
+        "score": 0.7466666666666666,
+        "case_id": "06_1685",
+        "case_name": "Stora Enso Australia Pty Ltd v CPI Group Limited [2006] FCA 1685 (8 December 2006)",
+        "case_date": "2006",
+        "catchwords": "misleading and deceptive conduct; invoice agreement between applicant and respondent whereby respondent undertook to pay invoices for supply of paper by applicant to third party companies; where respondent/cross-claimant at time considering acquiring third parties' business; where cross-claim that agreement invalid for misleading and deceptive conduct partly based on silence; whether cross-claimant could reasonably have expected cross-respondents to warn of companies' poor payment history and financial position; failure by both parties to call witness where both parties submitted that jones v dunkel inference should be drawn against other party; where witness equally available to both parties; whether principle in jones v dunkel applies; expert evidence; use of expert evidence to impeach credit of witness; opinion evidence about existence of fact furnished to prove fact's existence; whether permissible; trade practices; evidence; evidence",
+        "text_snippet": "that is claimed. That depends on analysing the conduct of the defendant in relation to that plaintiff alone. So here, it is necessary to consider the character of the particular conduct of the particular agent in relation to the particular purchasers, bearing in mind what matters of fact each knew a...",
+        "citations": [
+          "Butcher and Another v Lachlan Elder Realty Pty Ltd [2004] HCA 60 ; (2004) 212 ALR 357",
+          "Demagogue Pty Ltd v Ramensky and Another (1992) 39 FCR 31",
+          "Jones v Dunkel [1959] HCA 8 ; (1959) 101 CLR 298",
+          "Smith v The Queen [2001] HCA 50 ; (2001) 206 CLR 650",
+          "Warner and Another v Elders Rural Finance Limited and Others (1993) 41 FCR 399"
+        ]
+      },
+      {
+        "chunk_idx": 804,
+        "score": 0.6533333333333333,
+        "case_id": "06_1685",
+        "case_name": "Stora Enso Australia Pty Ltd v CPI Group Limited [2006] FCA 1685 (8 December 2006)",
+        "case_date": "2006",
+        "catchwords": "misleading and deceptive conduct; invoice agreement between applicant and respondent whereby respondent undertook to pay invoices for supply of paper by applicant to third party companies; where respondent/cross-claimant at time considering acquiring third parties' business; where cross-claim that agreement invalid for misleading and deceptive conduct partly based on silence; whether cross-claimant could reasonably have expected cross-respondents to warn of companies' poor payment history and financial position; failure by both parties to call witness where both parties submitted that jones v dunkel inference should be drawn against other party; where witness equally available to both parties; whether principle in jones v dunkel applies; expert evidence; use of expert evidence to impeach credit of witness; opinion evidence about existence of fact furnished to prove fact's existence; whether permissible; trade practices; evidence; evidence",
+        "text_snippet": "a matter of fact, made. Silence 129 It is clear from the evidence as a whole, that neither Mr Ellenberg nor Mr Fabrello told Mr Cassell, in a way which would have been readily and clearly understood, that the Boomerang companies were seriously in arrears and owed SEA over $6 million at the time CPI ...",
+        "citations": [
+          "Butcher and Another v Lachlan Elder Realty Pty Ltd [2004] HCA 60 ; (2004) 212 ALR 357",
+          "Demagogue Pty Ltd v Ramensky and Another (1992) 39 FCR 31",
+          "Jones v Dunkel [1959] HCA 8 ; (1959) 101 CLR 298",
+          "Smith v The Queen [2001] HCA 50 ; (2001) 206 CLR 650",
+          "Warner and Another v Elders Rural Finance Limited and Others (1993) 41 FCR 399"
+        ]
+      },
+      {
+        "chunk_idx": 809,
+        "score": 0.6266666666666666,
+        "case_id": "06_1685",
+        "case_name": "Stora Enso Australia Pty Ltd v CPI Group Limited [2006] FCA 1685 (8 December 2006)",
+        "case_date": "2006",
+        "catchwords": "misleading and deceptive conduct; invoice agreement between applicant and respondent whereby respondent undertook to pay invoices for supply of paper by applicant to third party companies; where respondent/cross-claimant at time considering acquiring third parties' business; where cross-claim that agreement invalid for misleading and deceptive conduct partly based on silence; whether cross-claimant could reasonably have expected cross-respondents to warn of companies' poor payment history and financial position; failure by both parties to call witness where both parties submitted that jones v dunkel inference should be drawn against other party; where witness equally available to both parties; whether principle in jones v dunkel applies; expert evidence; use of expert evidence to impeach credit of witness; opinion evidence about existence of fact furnished to prove fact's existence; whether permissible; trade practices; evidence; evidence",
+        "text_snippet": "estate. McHugh J (dissenting on a different point) at 383 to 384, at [109], analysed s 52 and said: 'The question whether conduct is misleading or deceptive or is likely to mislead or deceive is a question of fact. In determining whether a contravention of s 52 has occurred, the task of the court is...",
+        "citations": [
+          "Butcher and Another v Lachlan Elder Realty Pty Ltd [2004] HCA 60 ; (2004) 212 ALR 357",
+          "Demagogue Pty Ltd v Ramensky and Another (1992) 39 FCR 31",
+          "Jones v Dunkel [1959] HCA 8 ; (1959) 101 CLR 298",
+          "Smith v The Queen [2001] HCA 50 ; (2001) 206 CLR 650",
+          "Warner and Another v Elders Rural Finance Limited and Others (1993) 41 FCR 399"
+        ]
+      },
+      {
+        "chunk_idx": 1296,
+        "score": 0.6133333333333333,
+        "case_id": "06_1763",
+        "case_name": "Servier Laboratories (Australia) Pty Ltd v GenRx Pty Ltd [2006] FCA 1763 (30 November 2006)",
+        "case_date": "2006",
+        "catchwords": "interlocutory injunction application; respondent about to market the generic equivalent of applicant's product; respondent's product only registered by therapeutic goods administration for two of the three indications for which applicant's product registered; subsequent to filing of application tga registered third indication; costs",
+        "text_snippet": "Limited v Oxford Asia Pacific Investments Proprietary Limited (No 2) [2006) FCA 1542 at par [5]. 6 In the present case the dispute arose in circumstances of great urgency. The parties are fierce trade rivals, and understandably concerned to protect their commercial interests. The Court should not be...",
+        "citations": [
+          "Oxford Funding Proprietary Limited v Oxford Asia Pacific Investments Proprietary Limited (No 2) [2006) FCA 1542 at [5]"
+        ]
+      }
+    ]
+  }
+]

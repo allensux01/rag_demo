@@ -1,0 +1,28 @@
+# Python environments
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local secrets
+.env
+.env.*
+
+# macOS / editor noise
+.DS_Store
+.idea/
+.vscode/
+
+# Downloaded datasets and generated heavy indexes
+legal_rag_demo/data/
+legal_rag_demo/outputs/hipporag_cloud_data/
+legal_rag_demo/outputs/lightrag_data/
+
+# Model and vector index artifacts
+*.faiss
+*.index
+*.npy
+*.npz
+
+# Local browser/test artifacts
+.playwright-mcp/
