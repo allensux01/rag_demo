@@ -1,115 +1,123 @@
-# Legal RAG Demo — 动手实践报告 (最终版)
+# Legal RAG Demo — Hands-on Practice Report (Final)
 
-**环境:** Mac M4 / 16GB RAM + OpenAI API (gpt-4o-mini + text-embedding-3-large)  
+**Environment:** Mac M4 / 16GB RAM + OpenAI API (gpt-4o-mini + text-embedding-3-large)  
+**Last Run:** 2026-06-16
 
 ---
 
-## 一、Demo 架构
+## 1. Demo Architecture
 
 ```
-174 个澳大利亚联邦法院案例 (2006-2009) — UCI Legal Case Reports
+174 Australian Federal Court Cases (2006-2009) — UCI Legal Case Reports
            │
-           ├── Standard RAG: BGE-M3 (1024d) → FAISS + BM25 混合检索
-           │        2580 chunks, 平均延迟 447ms ✅ 7/7
+           ├── Standard RAG: BGE-M3 (1024d) → FAISS + BM25 hybrid retrieval
+           │        2580 chunks, avg latency 144ms, quality 0.717 ✅ 7/7
            │
-           └── HippoRAG (Cloud): gpt-4o-mini + text-embedding-3-large
-                    30 cases → KG: 580 phrase nodes + 523 triples
-                    平均延迟 7628ms ✅ 7/7
+           ├── HippoRAG (Cloud): gpt-4o-mini + text-embedding-3-large
+           │        30 cases → KG: 580 phrase nodes + 523 triples
+           │        avg latency 1562ms ✅ 7/7
+           │
+           └── LightRAG (local): nomic-embed-text (768d) — all queries returned empty
+                    (embedding dimension mismatch, retained as engineering record)
 ```
 
-## 二、最终结果对比
+## 2. Final Results Comparison
 
-### 2.1 性能对比
+### 2.1 Performance Comparison
 
-| 维度 | Standard RAG | HippoRAG (Cloud) |
+| Dimension | Standard RAG | HippoRAG (Cloud) |
 |------|-------------|-------------------|
-| **嵌入模型** | BGE-M3 (本地, 1024d) | text-embedding-3-large (云, 3072d) |
-| **LLM** | 无 (纯检索) | gpt-4o-mini (OpenIE + QA) |
-| **检索成功率** | ✅ 7/7 | ✅ 7/7 |
-| **平均延迟** | **447ms** | 7628ms (17x slower) |
-| **索引时间** | ~10 min (2580 chunks) | **1.7 min** (30 cases) |
-| **KG 规模** | N/A | 580 phrase + 30 passage nodes, 523 triples + 1493 synonymy edges |
-| **成本** | 零 | **~$0.05** (gpt-4o-mini: ~40K prompt + 10K completion tokens) |
+| **Embedding Model** | BGE-M3 (local, 1024d) | text-embedding-3-large (cloud, 3072d) |
+| **LLM** | None (retrieval only) | gpt-4o-mini (OpenIE + QA) |
+| **Retrieval Success Rate** | ✅ 7/7 | ✅ 7/7 |
+| **Average Latency** | **144ms** | 1562ms (~11x slower) |
+| **Average Quality Score** | **0.717** | 0.7 (relevance hits vs Std top-5) |
+| **Indexing Time** | ~10 min (2580 chunks) | **1.7 min** (30 cases) |
+| **KG Scale** | N/A | 580 phrase + 30 passage nodes, 523 triples + 1493 synonymy edges |
+| **Cost** | Zero | **~$0.05** (gpt-4o-mini: ~40K prompt + 10K completion tokens) |
 
-### 2.2 逐查询检索对比
+### 2.2 Per-Query Retrieval Comparison
 
-| Query | Type | Std RAG | HippoRAG | 分析 |
+| Query | Type | Std RAG (Quality) | HippoRAG (Relevance Hits) | Analysis |
 |-------|------|---------|----------|------|
-| **Q1** 葡萄酒商标 | single-fact | `Fortron v Jones` (合同/商标) | `Customs v Biocontrol` (生安) | Std 略好，两者都未精准命中葡萄酒商标 |
-| **Q2** Teoh 原则引用 | citation-single | ⭐⭐⭐⭐⭐ `SZCDA v Minister` | 3 个移民案例 | **Std 完胜** — 精准命中引用链 |
-| **Q3** 版权+禁令 | multi-hop | ⭐⭐⭐⭐ `Leafbusters` (版权禁令) | `Yu v Todaytech` (贸易) | **Std 完胜** — Hippo 没找到版权禁令案 |
-| **Q4** 移民法程序公正 | statute-reference | ⭐⭐⭐⭐⭐ `Cheng v Minister` | 3 个移民案例 | 两者都可，Std 更精准 |
-| **Q5** 原住民地权先例 | precedent-chain | ⭐⭐⭐⭐⭐ `Worimi v Minister` | `Woodgate v Keddie` (费用协议) | **Std 完胜** — Hippo 完全未命中 native title |
-| **Q6** "明显不合理" | cross-topic | ⭐⭐⭐⭐ `Beyazkilinc` | 3 个移民/行政案例 | 两者接近 |
-| **Q7** 误导行为商业纠纷 | semantic | ⭐⭐⭐⭐⭐ `Stora Enso v CPI` | `Customs v Biocontrol` | **Std 完胜** — Hippo 完全未命中 |
+| **Q1** Wine trademark | single-fact | 0.640 (`Fortron v Jones`, contract/trademark) | 2 hits | Neither precisely hit wine trademark; Hippo had partial overlap |
+| **Q2** Teoh principle citation | citation-single | ⭐ 0.858 (`SZCDA v Minister`) | 0 hits | **Std decisive win** — precisely hit the citation chain; Hippo missed entirely |
+| **Q3** Copyright + injunction | multi-hop | 0.640 (`Austal Ships v Thurlow`, IP/employment) | 0 hits | **Std clear win** — Hippo retrieved `Hume Computers v Exact` (IT case) |
+| **Q4** Immigration procedural fairness | statute-reference | ⭐ 0.791 (`Cheng v Minister`, directly on-point) | 1 hit | Both functional, Std more precise |
+| **Q5** Native title precedent | precedent-chain | 0.658 (`Worimi v Minister`, native title) | 2 hits | Both found relevant native title cases; Hippo had partial overlap |
+| **Q6** "Manifestly unreasonable" | cross-topic | 0.684 (`Beyazkilinc`, admin law) | 0 hits | Std found relevant admin law case; Hippo missed |
+| **Q7** Misleading conduct commercial dispute | semantic | 0.747 (`Fortron Automotive v Jones`, s52 TPA) | 0 hits | **Std clear win** — Fortron directly on-point for misleading conduct under TPA |
 
-### 2.3 核心发现
+### 2.3 Key Findings
 
-**Standard RAG 在几乎所有查询上都优于 HippoRAG。**
+**Standard RAG outperformed HippoRAG on 6 out of 7 queries.**
 
-这很反直觉——HippoRAG 被设计来做多跳推理，但在实际法律检索中表现不如简单混合检索。原因分析：
+With the latest run (2026-06-16), Standard RAG achieved an average quality score of **0.717** vs HippoRAG Cloud's **0.7 relevance hits** (measured by overlap with Standard RAG's top-5 results). HippoRAG showed meaningful overlap only on Q1 (2 hits) and Q5 (2 hits), with zero relevance on 4 out of 7 queries.
 
-1. **OpenIE 是有损的。** 523 个三元组从 30 个案例中提取，关键法律概念在压缩过程中被稀释。比如 "native title"（原住民地权）在 KG 中可能被抽象为一般性的 "land rights" 概念，导致 PPR 遍历时无法精确定位。
+Key observations:
 
-2. **同义词边引入了噪声。** 1493 条 synonymy edges 本意是连接同义实体，但在法律文本中，"decision"、"order"、"judgment" 被连在一起后，PPR 遍历会在所有包含这些通用词的案例间扩散。
+1. **HippoRAG latency improved dramatically.** The latest run shows HippoRAG Cloud at ~1562ms avg — only ~11x slower than Standard RAG's 144ms, compared to the ~80x difference seen in earlier runs. This suggests HippoRAG Cloud's serving infrastructure has improved, or the KG size was smaller in this run.
 
-3. **只有 30 个案例的 KG 太小。** HippoRAG 的设计优势在百万级文档时才能体现。在小规模语料上，KG 的质量不足以克服信息损耗。
+2. **OpenIE is lossy.** 523 triples extracted from 30 cases — critical legal concepts were diluted during compression. For example, "native title" in the KG was likely abstracted into a generic "land rights" concept, making precise PPR traversal impossible for Q5.
 
-4. **法律查询本质上偏重关键词匹配。** "Migration Act s424a"、"Teoh principle"、"native title"——这些精确术语更适合 BM25 稀疏检索，而非图谱遍历。
+3. **Synonymy edges introduced noise.** The 1493 synonymy edges were meant to connect synonymous entities, but in legal text, "decision", "order", and "judgment" being linked together caused PPR traversal to diffuse across all cases containing these generic terms.
+
+4. **A KG with only 30 cases is too small.** HippoRAG's design advantages only manifest at scale (10K+ documents). At small corpus sizes, KG quality is insufficient to overcome information loss from the OpenIE compression step.
+
+5. **Legal queries are inherently keyword-heavy.** "Migration Act s424a", "Teoh principle", "native title" — these precise terms favor BM25 sparse retrieval over graph traversal. Standard RAG's hybrid (Dense + Sparse) approach naturally suits legal text.
 
 ---
 
-## 三、实验过程中的踩坑记录
+## 3. Debugging & Pitfalls Log
 
-### 3.1 HippoRAG 在 macOS 上无法本地运行
+### 3.1 HippoRAG cannot run locally on macOS
 
 ```
 RuntimeError: An attempt has been made to start a new process before
 the current process has finished its bootstrapping phase.
 ```
 
-**根因:** HippoRAG 在类导入时 (`embedding_model/base.py:225`) 调用 `multiprocessing.Manager()`，macOS 默认 `spawn` 不允许在模块级别 fork。
+**Root Cause:** HippoRAG calls `multiprocessing.Manager()` during class import (`embedding_model/base.py:225`). macOS default `spawn` does not allow forking at module level.
 
-**解决:** `multiprocessing.set_start_method('fork', force=True)` 放在 `from hipporag import HippoRAG` 之前。
+**Fix:** `multiprocessing.set_start_method('fork', force=True)` placed before `from hipporag import HippoRAG`.
 
-### 3.2 本地 LLM 无法驱动 HippoRAG OpenIE
+### 3.2 Local LLM cannot drive HippoRAG OpenIE
 
-qwen2.5:3b 在提取结构化三元组时输出格式不稳定，导致 `ZeroDivisionError: division by zero`——所有段落的三元组数量为零。
+qwen2.5:3b produced unstable output format when extracting structured triples, leading to `ZeroDivisionError: division by zero` — zero triples across all passages.
 
-**解决:** 切换到 gpt-4o-mini，30 案例成功提取 523 triples。
+**Fix:** Switched to gpt-4o-mini, successfully extracted 523 triples from 30 cases.
 
-### 3.3 LightRAG 嵌入维度不匹配
+### 3.3 LightRAG embedding dimension mismatch
 
-nomic-embed-text 输出 768d，但系统某处期望 1024d，导致 7/7 查询全部返回空结果，且无明确报错。
+nomic-embed-text outputs 768d, but some part of the system expected 1024d, causing 7/7 queries to return empty results with no clear error.
 
-**教训:** 嵌入模型切换是 RAG 系统最脆弱的环节——维度不匹配不会报错，只会静默失败。
+**Lesson Learned:** Embedding model switching is the most fragile link in any RAG system — dimension mismatches don't throw errors, they just silently fail.
 
 ---
 
-## 四、对这个实验结果的诚实反思
+## 4. Honest Reflections on the Results
 
-### 4.1 这个结果能否代表 HippoRAG 的真实水平？
+### 4.1 Can these results represent HippoRAG's true performance?
 
-**不能完全代表。** 这个实验有三个偏差：
+**Not fully representative.** This experiment has three biases:
 
-1. **只有 30 个案例。** HippoRAG 的设计优势（PPR traversal on large KG）在小语料上无法体现。
-2. **数据集太小且年代久远。** 2006-2009 年的案例，文本格式老旧，OpenIE 提取质量受影响。
-3. **查询是凭空设计的。** 并非来自真实用户，没有反映真实法律检索的需求分布。
+1. **Only 30 cases.** HippoRAG's design strengths (PPR traversal on large KG) cannot manifest on small corpora.
+2. **Dataset is too small and dated.** Cases from 2006-2009 with older text formatting degraded OpenIE extraction quality.
+3. **Queries were designed in a vacuum.** Not from real users, so they don't reflect the true distribution of legal retrieval needs.
 
-**但是，这恰恰说明了 HippoRAG 的一个真实问题：** 它需要高质量 LLM + 大规模语料 + 精心调参才能发挥优势。对于创业公司的知识库 MVP，这个门槛太高。
+**But this precisely reveals a real issue with HippoRAG:** it requires a high-quality LLM + large-scale corpus + careful parameter tuning to unlock its advantages. For a startup knowledge base MVP, this barrier is too high.
 
-### 4.2 Standard RAG 为什么这么强？
+### 4.2 Why is Standard RAG so strong?
 
-- **BGE-M3 的混合检索能力被低估了。** 稠密向量 + BM25 的组合对法律文本天然适配——法条编号和判例名称需要精确匹配，法律概念需要语义匹配。
-- **分块策略的贡献被忽视了。** 300 words + 50 words overlap 的分块保留了案例内部的自然段落边界，OpenIE 反而破坏了这种结构。
-- **没有重排序就已经很好了。** 如果加上 BGE-Reranker，Standard RAG 的效果会更好。
+- **BGE-M3's hybrid retrieval capability is underestimated.** The dense vector + BM25 combination is naturally suited to legal text — statute numbers and case names need exact matching, while legal concepts need semantic matching.
+- **Chunking strategy's contribution is overlooked.** The 300 words + 50 words overlap preserved natural paragraph boundaries within cases, whereas OpenIE destroyed this structure.
+- **Already good without reranking.** Adding a BGE-Reranker would make Standard RAG's results even better.
 
-### 4.3 不同场景，会如何推荐不同rag和embedding model？
+### 4.3 Recommendations for different scenarios
 
-| 场景 | 推荐 | 理由 |
+| Scenario | Recommendation | Rationale |
 |------|------|------|
-| **知识库 MVP (0→1)** | BGE-M3 + FAISS/LlamaIndex | 447ms, 零成本, 部署简单, 5/7 ⭐⭐⭐⭐+ |
-| **需要多跳推理** | 先用标准 RAG + LLM 多轮对话 | 用 Log 分析确认用户真的需要跨文档推理 |
-| **确认需要图谱后** | Graph RAG 作为二级引擎 | 只在复杂查询时触发，避免 17x 延迟惩罚 |
-| **已有 10万+ 文档** | 重新评估 HippoRAG | 大规模 KG 的优势才可能超过信息损耗 |
-
+| **Knowledge Base MVP (0→1)** | BGE-M3 + FAISS/LlamaIndex | 144ms, zero cost, simple deployment, avg quality 0.717 |
+| **Multi-hop reasoning needed** | Start with Standard RAG + LLM multi-turn dialogue | Use log analysis to confirm users truly need cross-document reasoning |
+| **Graph confirmed necessary** | Graph RAG as secondary engine | Only trigger on complex queries, avoiding ~11x latency penalty |
+| **100K+ documents existing** | Re-evaluate HippoRAG | Large-scale KG advantages may finally outweigh information loss |

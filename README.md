@@ -1,32 +1,32 @@
-# RAG框架调研 - (HippoRAG/BGE-M3/Harrier)
+# RAG Framework Research — HippoRAG / BGE-M3 / Harrier
 
-这个项目是一个 RAG 框架调研与hands-on experience。核心目标不是做一个“漂亮 benchmark”，而是用一个可复现的小实验解释：HippoRAG 这类 Graph RAG 在论文指标上很强，但在小语料、MVP、macOS 本地开发场景里未必比 Standard RAG 更实用。
+This project is a RAG framework survey with hands-on experience. The core goal is not to produce a "polished benchmark," but to use a reproducible small experiment to explain: HippoRAG and similar Graph RAG approaches score high on paper metrics, but on small corpora, MVP scenarios, and macOS local dev environments, they are not necessarily more practical than Standard RAG.
 
-## 项目内容
+## Project Contents
 
-| 文件 | 说明 |
+| File | Description |
 |------|------|
-| `RAG_FRAMEWORK_RESEARCH.md` | 主报告，覆盖 HippoRAG、RAG 框架对比、BGE-M3/Harrier、选型建议 |
-| `DEMO_REPORT.md` | 动手实验报告，记录成功结果、失败路径和工程判断 |
-| `legal_rag_demo/` | 澳大利亚联邦法院案例 RAG 对比 demo |
+| `RAG_FRAMEWORK_RESEARCH.md` | Main report, covering HippoRAG, RAG framework comparison, BGE-M3/Harrier, and recommendations |
+| `DEMO_REPORT.md` | Hands-on experiment report, documenting successes, failures, and engineering judgments |
+| `legal_rag_demo/` | Australian Federal Court case RAG comparison demo |
 
-## 核心结论
+## Key Conclusions
 
-- HippoRAG 的创新点是知识图谱 + Personalized PageRank，用单步检索做多跳推理。
-- 在 30 个法律案例的小语料实验中，Standard RAG 的检索质量和延迟都优于 HippoRAG Cloud。
-- BGE-M3 是成熟、中文友好、工程上很稳的嵌入模型；Harrier 指标更强，但 27B 参数对本机和 MVP 场景不现实。
-- 面向创业公司 MVP，更推荐 `BGE-M3 + LlamaIndex + pgvector` 或直接使用 Dify/RAGFlow 快速落地。
+- HippoRAG's innovation is knowledge graph + Personalized PageRank, enabling single-step multi-hop retrieval.
+- In a 30-legal-case small-corpus experiment, Standard RAG outperformed HippoRAG Cloud in both retrieval quality and latency.
+- BGE-M3 is a mature, Chinese-friendly, and engineering-reliable embedding model; Harrier scores higher on benchmarks but its 27B parameters are impractical for local and MVP scenarios.
+- For startup MVPs, we recommend `BGE-M3 + LlamaIndex + pgvector` or directly using Dify/RAGFlow for fast delivery.
 
-## 快速开始
+## Quick Start
 
-### 环境要求
+### Requirements
 
 - Python 3.10
-- Ollama，本地 Standard RAG / LightRAG 路线会用到
-- OpenAI API key，HippoRAG Cloud 路线需要
-- Apple Silicon / 16GB RAM 已实测可运行 Standard RAG
+- Ollama, used for local Standard RAG / LightRAG pipeline
+- OpenAI API key, required for HippoRAG Cloud pipeline
+- Apple Silicon / 16GB RAM verified to run Standard RAG
 
-### 安装依赖
+### Install Dependencies
 
 ```bash
 cd legal_rag_demo
@@ -35,42 +35,60 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-### 运行主流程
+### Run Pipeline
 
 ```bash
 python 02_prepare_data.py
 python 03_standard_rag.py
 
-# HippoRAG Cloud 需要 OpenAI API key
+# HippoRAG Cloud requires OpenAI API key
 export OPENAI_API_KEY='sk-...'
 python 04_hipporag_cloud.py
 
 python 05_run_comparison.py
 ```
 
-## Demo 架构
+## Demo Architecture
 
 ```text
-174 澳大利亚联邦法院案例 (2006-2009)
+174 Australian Federal Court cases (2006-2009)
   ├── Standard RAG
-  │   └── BGE-M3 (1024d) + FAISS + BM25
+  │   └── BGE-M3 (1024d) + FAISS + BM25, avg latency 144ms, quality 0.717
   ├── LightRAG
-  │   └── Ollama + nomic-embed-text，本地 Graph RAG 尝试，保留失败记录
+  │   └── Ollama + nomic-embed-text, local Graph RAG attempt — failed (dimension mismatch)
   └── HippoRAG Cloud
-      └── gpt-4o-mini + text-embedding-3-large + KG/PPR
+      └── gpt-4o-mini + text-embedding-3-large + KG/PPR, avg latency 1562ms (~11x Std)
 ```
 
-## 当前实验结果
+## Current Results
 
-| 路线 | 结果 | 平均延迟 | 备注 |
-|------|------|----------|------|
-| Standard RAG | 7/7 | 约 447ms | 小语料上效果最好 |
-| HippoRAG Cloud | 7/7 | 约 7628ms | 可运行，但慢很多 |
-| LightRAG | 失败记录保留 | N/A | 嵌入维度不匹配导致空结果 |
+| Pipeline | Result | Avg Latency | Quality | Notes |
+|------|------|----------|------|------|
+| Standard RAG | 7/7 | ~144ms | 0.717 | Best performance on small corpus, hybrid retrieval Dense+Sparse |
+| HippoRAG Cloud | 7/7 | ~1562ms | 0.7 relevance hits | ~11x slower than Standard RAG; limited advantage on 30 cases |
+| LightRAG | Failure record retained | N/A | N/A | Embedding dimension mismatch caused empty results |
 
-## 已知踩坑
+## Demo Screenshots
 
-1. HippoRAG 2.0.0a3 在 macOS 上需要先调用 `multiprocessing.set_start_method('fork')`。
-2. 本地 `qwen2.5:3b` 无法稳定驱动 HippoRAG OpenIE，需要 GPT-4 级别 LLM。
-3. LightRAG v1.5.2 曾遇到 `768d` vs `1024d` 嵌入维度不匹配，失败结果没有删掉，作为工程记录保留。
-4. 论文 benchmark 分数不能直接等同于生产可用性，尤其是小数据、低成本、快速交付场景。
+### 1. Data Preparation — XML parsing, case filtering, text chunking
+
+![02_prepare-data](screenshots/02_prepare-data.png)
+
+### 2. Standard RAG — BGE-M3 + FAISS + BM25 hybrid retrieval, 7 queries
+
+![03_standard-rag](screenshots/03_standard-rag.png)
+
+### 3. HippoRAG Cloud — OpenIE KG construction + PPR graph retrieval
+
+![04_hippo-rag](screenshots/04_hippo-rag.png)
+
+### 4. Run Comparison — side-by-side latency & quality head-to-head
+
+![05_run-comparison](screenshots/05_run-comparison.png)
+
+## Known Pitfalls
+
+1. HippoRAG 2.0.0a3 on macOS requires calling `multiprocessing.set_start_method('fork')` first.
+2. Local `qwen2.5:3b` cannot reliably drive HippoRAG OpenIE; a GPT-4-level LLM is required.
+3. LightRAG v1.5.2 encountered a `768d` vs `1024d` embedding dimension mismatch; the failed result was kept as an engineering record.
+4. Paper benchmark scores do not directly translate to production usability, especially for small-data, low-cost, fast-delivery scenarios.

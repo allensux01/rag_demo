@@ -3,7 +3,7 @@
     "query_id": "Q1",
     "query_type": "single-fact",
     "query": "What did the Federal Court decide about trade mark infringement for wine products?",
-    "latency_ms": 2085.1380825042725,
+    "latency_ms": 262.5410556793213,
     "results": [
       {
         "chunk_idx": 858,
@@ -110,7 +110,7 @@
     "query_id": "Q2",
     "query_type": "citation-single",
     "query": "How did later cases apply the principle from Minister for Immigration and Ethnic Affairs v Teoh?",
-    "latency_ms": 302.1671772003174,
+    "latency_ms": 103.48010063171387,
     "results": [
       {
         "chunk_idx": 297,
@@ -214,7 +214,7 @@
     "query_id": "Q3",
     "query_type": "multi-hop",
     "query": "Find cases where the court considered both copyright infringement AND whether an injunction should be granted.",
-    "latency_ms": 162.86206245422363,
+    "latency_ms": 99.22504425048828,
     "results": [
       {
         "chunk_idx": 1138,
@@ -279,7 +279,7 @@
     "query_id": "Q4",
     "query_type": "statute-reference",
     "query": "Which migration cases discuss procedural fairness in visa cancellation decisions under the Migration Act?",
-    "latency_ms": 192.34299659729004,
+    "latency_ms": 308.2160949707031,
     "results": [
       {
         "chunk_idx": 2340,
@@ -347,7 +347,7 @@
     "query_id": "Q5",
     "query_type": "precedent-chain",
     "query": "Was there a case in 2006 that applied legal principles from an earlier native title decision?",
-    "latency_ms": 159.20376777648926,
+    "latency_ms": 108.32905769348145,
     "results": [
       {
         "chunk_idx": 418,
@@ -428,7 +428,7 @@
     "query_id": "Q6",
     "query_type": "cross-topic",
     "query": "When did the court consider whether a decision was manifestly unreasonable in the context of administrative law?",
-    "latency_ms": 67.94309616088867,
+    "latency_ms": 31.22115135192871,
     "results": [
       {
         "chunk_idx": 162,
@@ -539,7 +539,7 @@
     "query_id": "Q7",
     "query_type": "semantic",
     "query": "What legal reasoning has the Court applied when dealing with allegations of misleading or deceptive conduct in commercial disputes?",
-    "latency_ms": 161.74697875976562,
+    "latency_ms": 95.85404396057129,
     "results": [
       {
         "chunk_idx": 860,
